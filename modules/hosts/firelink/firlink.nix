@@ -91,7 +91,7 @@
             gparted
             jdk
             libva
-            libreoffice-still
+            libreoffice
             meson
             nix-init
             nodejs
