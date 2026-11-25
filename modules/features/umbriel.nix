@@ -140,16 +140,18 @@
               match.app_id = "^emacs$|^steam$";
               default_output = "DP-1";
               default_maximize = true;
+              default_floating = false;
             }
 
             {
               match.app_id = "^steam_app_.*$";
+              default_output = "DP-1";
               confine_pointer = true;
               default_fullscreen = true;
             }
 
             {
-              match.app_id = "^steam$";
+              # match.app_id = "^steam$";
               match.title = [
                 "^Friends List$"
                 "^Steam Settings$"
