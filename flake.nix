@@ -42,6 +42,10 @@
       url = "github:noctalia-dev/umbriel/cachix";
     };
 
+    luciole = {
+      url = "github:noctalia-dev/luciole";
+    };
+
     nixflix = {
       url = "github:kiriwalawren/nixflix";
       inputs.nixpkgs.follows = "nixpkgs-unstable";

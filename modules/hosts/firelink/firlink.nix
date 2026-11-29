@@ -12,6 +12,7 @@
         includes = with mercer; [
           desktop
           kitty
+          luciole
           noctalia
           rmpc
           umbriel
