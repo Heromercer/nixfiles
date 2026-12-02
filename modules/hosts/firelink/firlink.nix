@@ -69,6 +69,15 @@
               "nofail"
             ];
           };
+          "/mnt/extra" = {
+            device = "/dev/disk/by-uuid/5c170b67-c9e0-41ee-a6c1-98c6e27b9a90";
+            fsType = "ext4";
+            label = null;
+            options = [
+              "defaults"
+              "nofail"
+            ];
+          };
         };
 
         virtualisation.docker = {
