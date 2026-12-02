@@ -1,5 +1,6 @@
-{config, ...}: let
-  theme = ''   
+{ config, ... }:
+let
+  theme = ''
     /**
      * @name system24 (tokyo night)
      * @description a tui-style discord theme. based on tokyo night theme (https://github.com/tokyo-night/tokyo-night-vscode-theme).
@@ -161,4 +162,7 @@
         --purple-4: hsl(261, 65%, 67%);
         --purple-5: hsl(261, 55%, 61%);
     } '';
-in {xdg.configFile."vesktop/themes/tokyo-night.css".text = theme;}
+in
+{
+  xdg.configFile."equibop/themes/tokyo-night.css".text = theme;
+}

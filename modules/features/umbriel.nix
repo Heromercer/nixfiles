@@ -131,7 +131,7 @@
 
           window_rule = [
             {
-              match.app_id = "^vivaldi-stable$|^vesktop$";
+              match.app_id = "^vivaldi-stable$|^vesktop$|^equibop$";
               default_output = "DP-3";
               default_maximize = true;
             }

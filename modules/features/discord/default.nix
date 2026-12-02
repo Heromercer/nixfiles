@@ -13,8 +13,9 @@
           enable = false;
         };
         vesktop = {
-          enable = true;
+          enable = false;
         };
+        equibop.enable = true;
         config = {
           frameless = true;
           autoUpdate = true;
@@ -24,6 +25,7 @@
 
           plugins = {
             webScreenShareFixes.enable = true;
+            equibopStreamFixes.enable = true;
           };
         };
       };
