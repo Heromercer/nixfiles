@@ -1,10 +1,4 @@
 {
-  den,
-  lib,
-  mercer,
-  ...
-}:
-{
   mercer.audio = {
     nixos =
       { pkgs, ... }:
@@ -17,7 +11,6 @@
           alsa.enable = true;
           alsa.support32Bit = true;
           pulse.enable = true;
-          jack.enable = true;
         };
 
         environment.systemPackages = with pkgs; [

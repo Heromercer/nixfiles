@@ -3,9 +3,8 @@
     nixos =
       { pkgs, ... }:
       {
-        services.mullvad-vpn = {
+        services.mullvad-vpn.gui = {
           enable = true;
-          package = pkgs.mullvad-vpn;
         };
       };
   };
