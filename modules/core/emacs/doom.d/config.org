@@ -181,4 +181,6 @@
   (setf (alist-get 'nixfmt apheleia-formatters) '("nixfmt"))
   (setf (alist-get 'nix-mode apheleia-mode-alist) 'nixfmt)
   (setf (alist-get 'nix-ts-mode apheleia-mode-alist) 'nixfmt))
+
+(remove-hook 'doom-first-input-hook #'evil-snipe-mode)
 #+end_src
