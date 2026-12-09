@@ -32,6 +32,13 @@
             "nixflix/radarr/api_key" = { inherit sopsFile; };
             "nixflix/radarr/password" = { inherit sopsFile; };
             "nixflix/radarr/username" = { inherit sopsFile; };
+            "nixflix/aurral/password" = { inherit sopsFile; };
+            "nixflix/aurral/api_key" = { inherit sopsFile; };
+            "nixflix/slskd/username" = { inherit sopsFile; };
+            "nixflix/slskd/password" = { inherit sopsFile; };
+            "nixflix/slskd/api_key" = { inherit sopsFile; };
+            "nixflix/soulseek/username" = { inherit sopsFile; };
+            "nixflix/soulseek/password" = { inherit sopsFile; };
             "nixflix/lidarr/api_key" = { inherit sopsFile; };
             "nixflix/lidarr/password" = { inherit sopsFile; };
             "nixflix/lidarr/username" = { inherit sopsFile; };
@@ -106,6 +113,28 @@
               hostConfig.password._secret = config.sops.secrets."nixflix/radarr/password".path;
               hostConfig.username._secret = config.sops.secrets."nixflix/radarr/username".path;
               hostConfig.bindAddress = "192.168.0.4";
+            };
+          };
+
+          aurral = {
+            enable = true;
+            apiKey._secret = config.sops.secrets."nixflix/aurral/api_key".path;
+            settings.users.admin = {
+              username = "admin";
+              role = "admin";
+              password._secret = config.sops.secrets."nixflix/aurral/password".path;
+            };
+          };
+
+          slskd = {
+            enable = true;
+            vpn.enable = false;
+            username._secret = config.sops.secrets."nixflix/slskd/username".path;
+            password._secret = config.sops.secrets."nixflix/slskd/password".path;
+            apiKey._secret = config.sops.secrets."nixflix/slskd/api_key".path;
+            settings.soulseek = {
+              username._secret = config.sops.secrets."nixflix/soulseek/username".path;
+              password._secret = config.sops.secrets."nixflix/soulseek/password".path;
             };
           };
 
