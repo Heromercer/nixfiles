@@ -32,6 +32,20 @@
           # ];
           defaultGateway = "192.168.50.1";
           nameservers = [ "8.8.8.8" ];
+          hosts = {
+            "192.168.0.4" = [
+              "jellyfin.nixflix"
+              "sonarr.nixflix"
+              "radarr.nixflix"
+              "seerr.nixflix"
+              "prowlarr.nixflix"
+              "sabnzbd.nixflix"
+              "navidrome.nixflix"
+              "lidarr.nixflix"
+              "aurral.nixflix"
+              "slskd.nixflix"
+            ];
+          };
         };
 
         boot = {
