@@ -141,9 +141,12 @@
             username._secret = config.sops.secrets."nixflix/slskd/username".path;
             password._secret = config.sops.secrets."nixflix/slskd/password".path;
             apiKey._secret = config.sops.secrets."nixflix/slskd/api_key".path;
-            settings.soulseek = {
-              username._secret = config.sops.secrets."nixflix/soulseek/username".path;
-              password._secret = config.sops.secrets."nixflix/soulseek/password".path;
+            settings = {
+              soulseek = {
+                username._secret = config.sops.secrets."nixflix/soulseek/username".path;
+                password._secret = config.sops.secrets."nixflix/soulseek/password".path;
+              };
+              shares.directories = [ "/data/media/aurral" ];
             };
           };
 
