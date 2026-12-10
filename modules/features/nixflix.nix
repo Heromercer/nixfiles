@@ -62,7 +62,10 @@
 
         imports = [ inputs.nixflix.nixosModules.default ];
 
-        systemd.services.seerr.environment.HOST = lib.mkForce "0.0.0.0";
+        networking.firewall.allowedTCPPorts = [
+          80
+          443
+        ];
 
         nixflix = {
           enable = true;
@@ -77,6 +80,11 @@
 
           recyclarr = {
             enable = true;
+          };
+
+          caddy = {
+            enable = true;
+            addHostsEntries = true;
           };
 
           postgres.enable = true;
@@ -129,6 +137,7 @@
           slskd = {
             enable = true;
             vpn.enable = false;
+            openFirewall = true;
             username._secret = config.sops.secrets."nixflix/slskd/username".path;
             password._secret = config.sops.secrets."nixflix/slskd/password".path;
             apiKey._secret = config.sops.secrets."nixflix/slskd/api_key".path;
@@ -197,10 +206,6 @@
               hostConfig.username._secret = config.sops.secrets."nixflix/prowlarr/username".path;
               hostConfig.bindAddress = "192.168.0.4";
               indexers = [
-                # {
-                #   name = "DrunkenSlug";
-                #   apiKey._secret = config.sops.secrets."indexer-api-keys/DrunkenSlug".path;
-                # }
                 {
                   name = "NZBFinder";
                   apiKey._secret = config.sops.secrets."nixflix/prowlarr/indexer_api_keys/NZBFinder".path;
@@ -227,7 +232,6 @@
 
             settings = {
               misc = {
-                host = "192.168.0.4";
                 api_key._secret = config.sops.secrets."nixflix/sabnzbd/api_key".path;
                 nzb_key._secret = config.sops.secrets."nixflix/sabnzbd/nzb_key".path;
                 username._secret = config.sops.secrets."nixflix/sabnzbd/username".path;
@@ -235,18 +239,6 @@
               };
 
               servers = [
-                {
-                  name = "Eweka";
-                  host = "sslreader.eweka.nl";
-                  port = 563;
-                  username._secret = config.sops.secrets."nixflix/sabnzbd/eweka/username".path;
-                  password._secret = config.sops.secrets."nixflix/sabnzbd/eweka/password".path;
-                  connections = 20;
-                  ssl = true;
-                  priority = 1;
-                  optional = true;
-                  retention = 3000;
-                }
                 {
                   name = "NewsgroupDirect";
                   host = "news.newsgroupdirect.com";
