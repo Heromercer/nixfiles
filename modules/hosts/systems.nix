@@ -15,6 +15,7 @@
       <mercer/plymouth>
       <mercer/secrets>
       <mercer/services/mysql>
+      <mercer/services/openrgb>
       <mercer/services/printing>
       <mercer/services/syncthing>
       <mercer/services/tailscale>
