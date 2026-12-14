@@ -19,13 +19,16 @@
         settings = {
           gui.user = "alec";
           devices = {
-            firelink.id = "UDVX4FQ-2VEM3IP-SLVKSWL-AXKBFHI-WFLR2SR-IJ7ZC4R-3A2W3XX-LMRNHQN";
+            firelink.id = "GTWFITL-4NAASGI-TOJBKFS-322OHJV-F3DIIAS-TN4T32G-LIHHQY7-JQNXQA4";
             phone.id = "KD5AMPB-XV4DR2L-K26YKNU-FBTKDAY-XJDULAV-JTC5ODG-IWXZ67L-IENUDAR";
-            tower.id = "UQ2WC3R-KEABIBQ-N7ISIZJ-QVHQBCL-SCKWHWV-DREIVAY-SKEDPIN-GCMDEAT";
+            tower.id = "TWNWEDJ-MPPYOEW-MR424LC-PQZIAUP-PLRPZNK-QMLK5XQ-FSPJN2J-HSN4QAT";
           };
           folders.org = {
             path = "/home/alec/Documents/org";
             devices = [
+              "tower"
+              "phone"
+              "firelink"
             ];
             versioning = {
               type = "staggered";
