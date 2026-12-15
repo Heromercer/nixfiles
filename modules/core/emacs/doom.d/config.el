@@ -105,7 +105,7 @@
         org-roam-ui-open-on-start nil))
 
 (after! org
-  (setq org-agenda-files '("~/Documents/org/agenda/agenda.org")))
+  (setq org-agenda-files '("~/Documents/org/agenda/20261214132554-agenda.org")))
 
 (defun org-agenda-open-hook()
   (olivetti-mode))
