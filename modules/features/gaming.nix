@@ -1,4 +1,3 @@
-{ inputs, ... }:
 {
   mercer.gaming = {
     nixos =
@@ -9,12 +8,11 @@
         ...
       }:
       {
-        nixpkgs.overlays = [ inputs.millennium.overlays.default ];
         programs.steam = {
           enable = true;
           gamescopeSession.enable = true;
           protontricks.enable = true;
-          package = pkgs.millennium-steam;
+          package = pkgs.steamWithMillennium;
           extraPackages = [
             pkgs.hidapi # for steam controller
           ];
