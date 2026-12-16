@@ -40,6 +40,7 @@
             xrandr
           ])
           ++ (with inputs'.nixpkgs-unstable.legacyPackages; [
+            bb-launcher
             quantframe
             protonplus
           ]);
