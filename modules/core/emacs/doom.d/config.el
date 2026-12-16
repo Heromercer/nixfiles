@@ -8,6 +8,9 @@
       :n "y" #'dirvish-yank-menu
       :v "y" #'dirvish-yank-menu)
 
+(custom-set-faces!
+  '(dirvish-hl-line :background "#2a2e45" :foreground unspecified :weight bold :extend t))
+
 (setq doom-theme 'doom-moonlight)
 ;; (setq catppuccin-flavor 'macchiato)
 (setq doom-user-dir (expand-file-name "~/.nixfiles/modules/core/emacs/doom.d/"))

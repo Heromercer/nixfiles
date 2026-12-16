@@ -25,6 +25,9 @@
       :map dirvish-mode-map
       :n "y" #'dirvish-yank-menu
       :v "y" #'dirvish-yank-menu)
+
+(custom-set-faces!
+  '(dirvish-hl-line :background "#2a2e45" :foreground unspecified :weight bold :extend t))
 #+end_src
 
 * Doom Settings
