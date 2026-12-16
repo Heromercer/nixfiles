@@ -35,6 +35,14 @@
   '(org-level-8 :inherit outline-8 :height 1.0)
   '(org-document-title :height 1.7 :bold t :underline nil))
 
+(after! org
+  (setq org-agenda-files '("~/Documents/org/agenda/20261214132554-agenda.org")))
+
+(defun org-agenda-open-hook()
+  (olivetti-mode))
+
+(add-hook 'org-agenda-mode-hook 'org-agenda-open-hook)
+
 (setq org-roam-directory "~/Documents/org/")
 
 (after! org-roam
@@ -106,14 +114,6 @@
         org-roam-ui-follow t
         org-roam-ui-update-on-save t
         org-roam-ui-open-on-start nil))
-
-(after! org
-  (setq org-agenda-files '("~/Documents/org/agenda/20261214132554-agenda.org")))
-
-(defun org-agenda-open-hook()
-  (olivetti-mode))
-
-(add-hook 'org-agenda-mode-hook 'org-agenda-open-hook)
 
 (after! stripspace
   (setq stripspace-only-if-initially-clean nil
