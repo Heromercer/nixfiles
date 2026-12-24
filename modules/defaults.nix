@@ -1,9 +1,9 @@
 { lib, den, ... }:
 {
   den.default = {
-    includes = [
-      den._.inputs'
-      den.provides.hostname
+    includes = with den.batteries; [
+      inputs'
+      hostname
     ];
 
     nixos =
