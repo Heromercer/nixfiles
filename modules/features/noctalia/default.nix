@@ -1,5 +1,16 @@
 { __findFile, inputs, ... }:
 {
+  flake-file.inputs = {
+    noctalia = {
+      url = "github:noctalia-dev/noctalia";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+    noctalia-greeter = {
+      url = "github:noctalia-dev/noctalia-greeter";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+  };
+
   mercer.noctalia = {
     includes = [
       <mercer/services/power-mngmt>
@@ -46,11 +57,16 @@
       programs.noctalia = {
 
         settings = {
+          backdrop = {
+            blur_intensity = 0.0;
+            enable = false;
+          };
           shell = {
             screenshot = {
               directory = "~/Pictures/Screenshots/";
             };
           };
+          weather.unit = "imperial";
         };
       };
     };

@@ -21,11 +21,11 @@
           '';
 
           shellAliases = {
-            nhs = "nh os switch";
-            nhsu = "nh os switch -u";
+            nhs = "nix run /home/alec/.nixfiles#write-flake && nh os switch";
+            nhsu = "nix run /home/alec/.nixfiles#write-flake && nh os switch -u";
             nhc = "nh clean all --keep 10 --ask";
             check = "sudo nix flake check --no-build";
-            nht = "sudo nixos-rebuild test --flake /home/alec/.nixfiles";
+            nht = "nix run /home/alec/.nixfiles#write-flake && sudo nixos-rebuild test --flake /home/alec/.nixfiles";
             nf = "cd .nixfiles && nvim";
             rebuild-tower = "nixos-rebuild switch --flake .#tower --target-host alec@192.168.0.4 --sudo --ask-sudo-password";
             man = "batman";
