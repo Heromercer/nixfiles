@@ -1,12 +1,16 @@
 {
   mercer,
   inputs,
+  __findFile,
   ...
 }:
 {
   den.schema.host.includes = [ mercer.nix ];
 
   mercer.nix = {
+    includes = [
+      <mercer/nix-alien>
+    ];
     nixos = { pkgs, ... }: {
       imports = [ inputs.nix-index-database.nixosModules.default ];
       programs = {
