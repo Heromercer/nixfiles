@@ -6,6 +6,10 @@
 {
   den.schema.user.includes = [ mercer.emacs ];
 
+  flake-file.inputs = {
+    nix-doom-emacs-unstraightened.url = "github:marienz/nix-doom-emacs-unstraightened";
+  };
+
   mercer.emacs = {
 
     homeManager =

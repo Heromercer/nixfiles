@@ -1,5 +1,8 @@
 { inputs, ... }:
 {
+  flake-file.inputs = {
+    umbriel.url = "github:noctalia-dev/umbriel/cachix";
+  };
   mercer.umbriel = {
     homeManager = {
       imports = [

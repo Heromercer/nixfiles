@@ -1,4 +1,8 @@
 { inputs, ... }: {
+  flake-file.inputs = {
+    luciole.url = "github:noctalia-dev/luciole";
+  };
+
   mercer.luciole = {
     nixos = { pkgs, ... }: {
       imports = [ inputs.luciole.nixosModules.default ];

@@ -7,10 +7,18 @@
 {
   den.schema.host.includes = [ mercer.nix ];
 
+  flake-file.inputs = {
+    nix-index-database = {
+      url = "github:nix-community/nix-index-database";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+  };
+
   mercer.nix = {
     includes = [
       <mercer/nix-alien>
     ];
+
     nixos = { pkgs, ... }: {
       imports = [ inputs.nix-index-database.nixosModules.default ];
       programs = {

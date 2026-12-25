@@ -3,6 +3,13 @@
   ...
 }:
 {
+  flake-file.inputs = {
+    nixflix = {
+      url = "github:kiriwalawren/nixflix";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+  };
+
   mercer.arr = {
     nixos =
       {

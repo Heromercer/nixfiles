@@ -6,6 +6,13 @@
 {
   # den.schema.host.includes = [ mercer.neovim ];
 
+  flake-file.inputs = {
+    nvf = {
+      url = "github:notashelf/nvf";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+  };
+
   mercer.neovim = {
     nixos =
       { pkgs, config, ... }:
