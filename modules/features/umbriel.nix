@@ -3,6 +3,7 @@
   flake-file.inputs = {
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
   };
+
   mercer.umbriel = {
     homeManager = {
       imports = [
@@ -12,7 +13,11 @@
       programs.umbriel = {
         enable = true;
         settings = {
-          general.autostart = [ "noctalia" ];
+          general.autostart = [
+            "noctalia"
+            "emacs"
+          ];
+
           keybinds = {
             "Mod+Return" = "spawn kitty -e fish -c 'fastfetch; exec fish'";
             "Mod+E" = "spawn kitty -e fish -c 'y; exec fish'";
