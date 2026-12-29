@@ -14,6 +14,7 @@
       <mercer/nixdatifier>
       <mercer/plymouth>
       <mercer/secrets>
+      <mercer/nix-secrets>
       <mercer/services/mysql>
       <mercer/services/openrgb>
       <mercer/services/printing>
