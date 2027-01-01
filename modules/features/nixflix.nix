@@ -100,22 +100,12 @@
 
           sonarr = {
             enable = true;
+            anime.enable = true;
             openFirewall = true;
             config = {
               apiKey._secret = config.sops.secrets."nixflix/sonarr/api_key".path;
               hostConfig.password._secret = config.sops.secrets."nixflix/sonarr/password".path;
               hostConfig.username._secret = config.sops.secrets."nixflix/sonarr/username".path;
-              hostConfig.bindAddress = "192.168.0.4";
-            };
-          };
-
-          sonarr-anime = {
-            enable = true;
-            openFirewall = true;
-            config = {
-              apiKey._secret = config.sops.secrets."nixflix/sonarr_anime/api_key".path;
-              hostConfig.password._secret = config.sops.secrets."nixflix/sonarr_anime/password".path;
-              hostConfig.username._secret = config.sops.secrets."nixflix/sonarr_anime/username".path;
               hostConfig.bindAddress = "192.168.0.4";
             };
           };
