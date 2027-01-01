@@ -32,6 +32,7 @@
             openmoji-color
             twemoji-color-font
             jetbrains-mono
+            sarasa-gothic
           ];
         };
       };

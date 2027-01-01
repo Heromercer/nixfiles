@@ -15,6 +15,7 @@
 ;; (setq catppuccin-flavor 'macchiato)
 (setq doom-user-dir (expand-file-name "~/.nixfiles/modules/core/emacs/doom.d/"))
 (setq doom-font (font-spec :family "JetBrains Mono" :size 15))
+(setq doom-font (font-spec :family "Sarasa Mono SC" :size 16))
 
 (setq org-directory "~/Documents/org/")
 (setq org-modern-table-vertical 1)
@@ -148,3 +149,16 @@
   (setf (alist-get 'nix-ts-mode apheleia-mode-alist) 'nixfmt))
 
 (remove-hook 'doom-first-input-hook #'evil-snipe-mode)
+
+(defun input-hanzi ()
+  (interactive)
+  (set-input-method "pyim"))
+
+(defun input-pinyin ()
+  (interactive)
+  (set-input-method "chinese-sisheng"))
+
+(map! :leader
+      (:prefix ("l" . "language")
+       :desc "Hanzi input"  "h" #'input-hanzi
+       :desc "Pinyin input" "p" #'input-pinyin))

@@ -14,3 +14,6 @@
 (package! vertico-posframe)
 
 (package! stripspace)
+
+(package! pyim)
+(package! pyim-basedict)
