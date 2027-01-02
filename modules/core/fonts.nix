@@ -32,7 +32,8 @@
             openmoji-color
             twemoji-color-font
             jetbrains-mono
-            sarasa-gothic
+            maple-mono.NF
+            maple-mono.NF-CN
           ];
         };
       };

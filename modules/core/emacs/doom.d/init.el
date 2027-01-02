@@ -33,7 +33,7 @@
 
             :checkers
             (syntax +icons +flymake +childframe)
-            (spell +flyspell)
+            (spell +flyspell +hunspell)
             grammar
 
             :completion
@@ -55,7 +55,7 @@
 
             :tools
             lsp
-            lookup
+            (lookup +dictionary +offline)
             magit
             pdf
             tree-sitter

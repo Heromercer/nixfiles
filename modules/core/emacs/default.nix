@@ -36,16 +36,17 @@
           ffmpegthumbnailer
           mediainfo
           vips
-
           # pakcage for spelling checks
           ispell
-
+          hunspell
+          hunspellDicts.all
           # package for grammar
           languagetool
-
           # lsps
           nil
           yaml-language-server
+          # dictionary support
+          wordnet
         ];
       };
   };

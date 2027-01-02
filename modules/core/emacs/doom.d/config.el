@@ -14,8 +14,8 @@
 (setq doom-theme 'doom-moonlight)
 ;; (setq catppuccin-flavor 'macchiato)
 (setq doom-user-dir (expand-file-name "~/.nixfiles/modules/core/emacs/doom.d/"))
-(setq doom-font (font-spec :family "JetBrains Mono" :size 15))
-(setq doom-font (font-spec :family "Sarasa Mono SC" :size 16))
+;; (setq doom-font (font-spec :family "JetBrains Mono" :size 16))
+(setq doom-font (font-spec :family "Maple Mono NF CN" :size 15))
 
 (setq org-directory "~/Documents/org/")
 (setq org-modern-table-vertical 1)
